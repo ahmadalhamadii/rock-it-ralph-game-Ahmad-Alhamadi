@@ -1,18 +1,18 @@
 # Wreck-It Ralph Game
 
-A simple arcade-style game inspired by Wreck-It Ralph, built using C programming.
+A simple arcade-style game inspired by Wreck-It Ralph.
 
 ## Description
 
-This project recreates a basic version of the classic Wreck-It Ralph gameplay where the player controls Ralph and interacts with moving game elements.
+This project recreates a basic version of the classic Wreck-It Ralph gameplay where the player controls Ralph and interacts with moving game elements. 
 
 ## Features
 
-* Player movement controls
+* Player movement controls. The player cn move in all 4 directions and also dash it he uses the joystcik diagaonals
 * Collision detection
-* Score tracking
-* Basic game loop mechanics
-* Retro arcade-inspired gameplay
+* Score tracking- at the top of the lcd screen
+* Basic game loop mechanics icluded in the code
+
 
 ## How to Run
 
@@ -23,16 +23,14 @@ This project recreates a basic version of the classic Wreck-It Ralph gameplay wh
 
 ## Technologies Used
 
-* C Programming Language
 * Visual Studio / GCC Compiler
 
 ## Author
 
-[Your Name]
+Ahmad Alhamadi 
 
 ## Future Improvements
 
-* Improved graphics
-* Better animations
-* Sound effects
-* Additional levels
+* I look forward into improving the games responnses and the overall concept of the game shcuh as adding hidden easter eggs  
+
+
